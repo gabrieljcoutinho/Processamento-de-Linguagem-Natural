@@ -1,0 +1,1 @@
+Muitos chats são na verdade chatbot que há a interatividade do usuário e o BOT através de um siteam computacional n oqual nã há ninguem vendo os dados
